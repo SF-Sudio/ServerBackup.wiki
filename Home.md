@@ -3,11 +3,11 @@ Welcome to the ServerBackup wiki!
 ***
 
 Content:
-1. [Features](https://github.com/SebliYT/ServerBackup/wiki/Features)
-2. [Commands](https://github.com/SebliYT/ServerBackup/wiki/Commands)
-3. [Configuration](https://github.com/SebliYT/ServerBackup/wiki/Configuration)
-4. [Dynamic Backups](https://github.com/SebliYT/ServerBackup/wiki/Dynamic-Backups)
-5. [Cloud Backups](https://github.com/SebliYT/ServerBackup/wiki/Cloud-Backups)
+1. [Features](https://github.com/SebliYT/ServerBackup/wiki/1.-Features)
+2. [Commands](https://github.com/SebliYT/ServerBackup/wiki/2.-Commands)
+3. [Configuration](https://github.com/SebliYT/ServerBackup/wiki/3.-Configuration)
+4. [Dynamic Backups](https://github.com/SebliYT/ServerBackup/wiki/4.-Dynamic-Backups)
+5. [Cloud Backups](https://github.com/SebliYT/ServerBackup/wiki/5.-Cloud-Backups)
 
 ***
 
