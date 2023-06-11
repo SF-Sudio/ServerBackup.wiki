@@ -8,6 +8,7 @@ Content:
 3. [Configuration](https://github.com/SebliYT/ServerBackup/wiki/3.-Configuration)
 4. [Dynamic Backups](https://github.com/SebliYT/ServerBackup/wiki/4.-Dynamic-Backups)
 5. [Cloud Backups](https://github.com/SebliYT/ServerBackup/wiki/5.-Cloud-Backups)
+6. [FAQ](https://github.com/SebliYT/ServerBackup/wiki/6.-FAQ)
 
 ***
 
